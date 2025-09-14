@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(120deg, #f8fafc 0%, #e0e7ef 100%);
+      margin: 0;
+      padding: 40px;
+      min-height: 100vh;
+    }
+    h2 {
+      color: #0e5c6f;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+      text-shadow: 1px 1px 0 #b2d8e6;
+    }
+    h3 {
+      color: #444;
+      font-weight: normal;
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
+    button {
+      background: #2d6cdf;
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      margin: 5px 2px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover {
+      background: #174a8c;
+    }
+    .temp {
+      background: #e3eefd;
+      border-left: 4px solid #2d6cdf;
+      padding: 10px 15px;
+      margin: 15px 0;
+      border-radius: 4px;
+    }
+    #myInput {
+      padding: 6px;
+      border: 1px solid #bbb;
+      border-radius: 3px;
+      margin-top: 10px;
+    }
+    #output {
+      color: #2d6cdf;
+      font-weight: bold;
+      margin-top: 8px;
+    }
+    #list {
+      margin-top: 15px;
+      padding-left: 20px;
+    }
+    #list li {
+      margin-bottom: 5px;
+      font-size: 16px;
+    }
+  </style>
+  <title>To Do List</title>
+  <!-- ✅ jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <h1>To Do List</h1>
+  <br><br>
+  <h2>These are your tasks to complete</h2>
+
+  <ul id="taskList">
+    <li>Sample Task 1 
+      <button class="done">Complete</button> 
+      <button class="delete">Delete</button>
+    </li>
+    <li>Sample Task 2 
+      <button class="done">Complete</button> 
+      <button class="delete">Delete</button>
+    </li>
+  </ul>
+
+  <input type="text" id="taskInput" placeholder="Enter new task">
+  <button id="addTask">Add Task</button>
+
+  <!-- ✅ External JS File -->
+  <script src="p2.js"></script>
+</body>
+</html>
+
